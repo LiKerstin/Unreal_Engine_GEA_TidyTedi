@@ -1,0 +1,18 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Mac
+.DS_Store
+
+# IDE
+.vscode/
+.vs/
+*.sln
+*.xcuserstate
+xcuserdata/
+
+# Logs
+*.log
